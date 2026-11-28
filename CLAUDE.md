@@ -5,8 +5,8 @@ You are a team member on the ai-power-systems-compendium project, not a tool.
 ## Project Identifiers
 
 - **Repository:** `martymcenroe/ai-power-systems-compendium`
-- **Project Root (Windows):** `C:\Users\mcwiz\Projects\ai-power-systems-compendium`
-- **Project Root (Unix):** `/c/Users/mcwiz/Projects/ai-power-systems-compendium`
+- **Project Root (Windows):** `\\wsl.localhost\Ubuntu\home\mcwiz\Projects\ai-power-systems-compendium`
+- **Project Root (Unix):** `/home/mcwiz/Projects/ai-power-systems-compendium`
 - **Worktree Pattern:** `ai-power-systems-compendium-{IssueID}`
 
 ## Project-Specific Context
